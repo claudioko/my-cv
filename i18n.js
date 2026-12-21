@@ -7,6 +7,7 @@ const translations = {
         // Navigation
         'nav.about': 'Sobre mí',
         'nav.experience': 'Experiencia',
+        'nav.ai': 'IA',
         'nav.skills': 'Skills',
         'nav.education': 'Educación',
         'nav.courses': 'Cursos',
@@ -78,6 +79,25 @@ const translations = {
         'exp.cst.d2': 'Desplegué e implementé los sistemas en múltiples cadenas de supermercados, gestionando la instalación, configuración y capacitación de usuarios finales.',
         'exp.cst.d3': 'Brindé soporte técnico integral a clientes, logrando altos niveles de satisfacción mediante resolución oportuna de incidencias y acompañamiento post-implementación.',
 
+        // AI
+        'ai.title': 'Desarrollo con <span class="accent">IA</span>',
+        'ai.intro': 'Claude Code es mi herramienta principal de desarrollo asistido por IA. Lo uso en proyectos reales, como la migración del Formulario 29 del SII, y he ayudado a que otros equipos lo incorporen a su trabajo.',
+        'ai.plan.title': 'De requerimientos a plan de implementación',
+        'ai.plan.context': 'Proyecto Migración Formulario 29 · SII',
+        'ai.plan.d1': 'Uso Claude Code para leer y analizar los documentos de requerimientos del Formulario 29.',
+        'ai.plan.d2': 'A partir de ese análisis genero la planificación de implementación de cada nueva funcionalidad antes de escribir código.',
+        'ai.skills.title': 'Skills a medida del proyecto',
+        'ai.skills.context': 'Proyecto Migración Formulario 29 · SII',
+        'ai.skills.d1': 'Creé skills de Claude Code específicas para el proyecto Formulario 29.',
+        'ai.skills.d2': 'Dejan como instrucciones reutilizables las tareas propias del proyecto, para que el agente las ejecute siempre de la misma forma.',
+        'ai.team.title': 'Adopción en el equipo',
+        'ai.team.context': 'Sonda · Equipo UI/UX y desarrollo',
+        'ai.team.d1': 'Investigué y conecté el MCP de Figma con Claude Code para el equipo de UI/UX.',
+        'ai.team.d2': 'Lideré la adopción interna de agentes de IA (Cursor, Claude, GitHub Copilot) en el equipo de desarrollo.',
+        'ai.tag.requirements': 'Análisis de requerimientos',
+        'ai.tag.planning': 'Planificación',
+        'ai.tag.automation': 'Automatización',
+
         // Skills
         'skills.title': 'Skills <span class="accent">Técnicas</span>',
         'skills.databases': 'Bases de Datos',
@@ -129,6 +149,7 @@ const translations = {
         // Navigation
         'nav.about': 'About',
         'nav.experience': 'Experience',
+        'nav.ai': 'AI',
         'nav.skills': 'Skills',
         'nav.education': 'Education',
         'nav.courses': 'Courses',
@@ -199,6 +220,25 @@ const translations = {
         'exp.cst.d1': 'Developed mobile inventory management applications using .NET Mobile and SQL Server CE for the retail sector, enabling real-time stock control directly on the sales floor.',
         'exp.cst.d2': 'Deployed and implemented systems across multiple supermarket chains, managing installation, configuration, and end-user onboarding.',
         'exp.cst.d3': 'Provided comprehensive technical support to clients, achieving high satisfaction levels through timely incident resolution and hands-on post-implementation assistance.',
+
+        // AI
+        'ai.title': 'AI-Assisted <span class="accent">Development</span>',
+        'ai.intro': 'Claude Code is my main AI-assisted development tool. I use it on real projects, such as the Form 29 migration for Chile\'s Internal Revenue Service (SII), and I have helped other teams bring it into their work.',
+        'ai.plan.title': 'From requirements to implementation plan',
+        'ai.plan.context': 'Form 29 Migration Project · SII',
+        'ai.plan.d1': 'I use Claude Code to read and analyze the Form 29 requirements documents.',
+        'ai.plan.d2': 'From that analysis I generate the implementation plan for each new feature before writing code.',
+        'ai.skills.title': 'Project-specific skills',
+        'ai.skills.context': 'Form 29 Migration Project · SII',
+        'ai.skills.d1': 'Created Claude Code skills specific to the Form 29 project.',
+        'ai.skills.d2': 'They turn the project\'s own tasks into reusable instructions, so the agent carries them out the same way every time.',
+        'ai.team.title': 'Team adoption',
+        'ai.team.context': 'Sonda · UI/UX and development teams',
+        'ai.team.d1': 'Researched and connected the Figma MCP to Claude Code for the UI/UX team.',
+        'ai.team.d2': 'Led the internal adoption of AI agents (Cursor, Claude, GitHub Copilot) in the development team.',
+        'ai.tag.requirements': 'Requirements analysis',
+        'ai.tag.planning': 'Planning',
+        'ai.tag.automation': 'Automation',
 
         // Skills
         'skills.title': 'Technical <span class="accent">Skills</span>',

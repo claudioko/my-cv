@@ -138,6 +138,7 @@
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#about" class="nav-link" data-i18n="nav.about">Sobre mí</a></li>
                 <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experiencia</a></li>
+                <li><a href="#ai" class="nav-link" data-i18n="nav.ai">IA</a></li>
                 <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
                 <li><a href="#education" class="nav-link" data-i18n="nav.education">Educación</a></li>
                 <li><a href="#certifications" class="nav-link" data-i18n="nav.courses">Cursos</a></li>
@@ -535,8 +536,70 @@
         </div>
     </section>
 
+    <!-- AI Section -->
+    <section class="section" id="ai">
+        <div class="container">
+            <h2 class="section-title reveal" data-i18n-html="ai.title">Desarrollo con <span class="accent">IA</span></h2>
+            <p class="ai-intro reveal" data-i18n="ai.intro">Claude Code es mi herramienta principal de desarrollo asistido por IA. Lo uso en proyectos reales, como la migración del Formulario 29 del SII, y he ayudado a que otros equipos lo incorporen a su trabajo.</p>
+            <div class="ai-grid">
+                <div class="ai-card reveal">
+                    <div class="ai-card-header">
+                        <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="8" y1="13" x2="16" y2="13"></line><line x1="8" y1="17" x2="13" y2="17"></line></svg>
+                        <h3 data-i18n="ai.plan.title">De requerimientos a plan de implementación</h3>
+                    </div>
+                    <p class="ai-card-context" data-i18n="ai.plan.context">Proyecto Migración Formulario 29 · SII</p>
+                    <ul class="timeline-details">
+                        <li data-i18n="ai.plan.d1">Uso Claude Code para leer y analizar los documentos de requerimientos del Formulario 29.</li>
+                        <li data-i18n="ai.plan.d2">A partir de ese análisis genero la planificación de implementación de cada nueva funcionalidad antes de escribir código.</li>
+                    </ul>
+                    <div class="timeline-tags">
+                        <span class="tag">Claude Code</span>
+                        <span class="tag" data-i18n="ai.tag.requirements">Análisis de requerimientos</span>
+                        <span class="tag" data-i18n="ai.tag.planning">Planificación</span>
+                    </div>
+                </div>
+                <div class="ai-card reveal">
+                    <div class="ai-card-header">
+                        <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        <h3 data-i18n="ai.skills.title">Skills a medida del proyecto</h3>
+                    </div>
+                    <p class="ai-card-context" data-i18n="ai.skills.context">Proyecto Migración Formulario 29 · SII</p>
+                    <ul class="timeline-details">
+                        <li data-i18n="ai.skills.d1">Creé skills de Claude Code específicas para el proyecto Formulario 29.</li>
+                        <li data-i18n="ai.skills.d2">Dejan como instrucciones reutilizables las tareas propias del proyecto, para que el agente las ejecute siempre de la misma forma.</li>
+                    </ul>
+                    <div class="timeline-tags">
+                        <span class="tag">Claude Code Skills</span>
+                        <span class="tag" data-i18n="ai.tag.automation">Automatización</span>
+                    </div>
+                </div>
+                <div class="ai-card reveal">
+                    <div class="ai-card-header">
+                        <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        <h3 data-i18n="ai.team.title">Adopción en el equipo</h3>
+                    </div>
+                    <p class="ai-card-context" data-i18n="ai.team.context">Sonda · Equipo UI/UX y desarrollo</p>
+                    <ul class="timeline-details">
+                        <li data-i18n="ai.team.d1">Investigué y conecté el MCP de Figma con Claude Code para el equipo de UI/UX.</li>
+                        <li data-i18n="ai.team.d2">Lideré la adopción interna de agentes de IA (Cursor, Claude, GitHub Copilot) en el equipo de desarrollo.</li>
+                    </ul>
+                    <div class="timeline-tags">
+                        <span class="tag">MCP</span>
+                        <span class="tag">Figma</span>
+                        <span class="tag">Claude Code</span>
+                        <span class="tag">Cursor</span>
+                        <span class="tag">GitHub Copilot</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Skills Section -->
-    <section class="section" id="skills">
+    <section class="section section-alt" id="skills">
         <div class="container">
             <h2 class="section-title reveal" data-i18n-html="skills.title">Skills <span class="accent">Técnicas</span>
             </h2>
@@ -753,7 +816,7 @@
     </section>
 
     <!-- Education Section -->
-    <section class="section section-alt" id="education">
+    <section class="section" id="education">
         <div class="container">
             <h2 class="section-title reveal" data-i18n-html="edu.title">Educación <span class="accent">&amp;
                     Idiomas</span>
@@ -803,7 +866,7 @@
     </section>
 
     <!-- Certifications Section -->
-    <section class="section" id="certifications">
+    <section class="section section-alt" id="certifications">
         <div class="container">
             <h2 class="section-title reveal" data-i18n-html="certs.title">Formación <span
                     class="accent">Adicional</span></h2>
@@ -894,7 +957,7 @@
     </section>
 
     <!-- References Section -->
-    <section class="section section-alt" id="references">
+    <section class="section" id="references">
         <div class="container">
             <h2 class="section-title reveal" data-i18n-html="refs.title">Referencias <span
                     class="accent">Profesionales</span></h2>
@@ -967,6 +1030,7 @@
                     <ul class="footer-nav">
                         <li><a href="#about" data-i18n="nav.about">Sobre mí</a></li>
                         <li><a href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+                        <li><a href="#ai" data-i18n="nav.ai">IA</a></li>
                         <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
                         <li><a href="#education" data-i18n="nav.education">Educación</a></li>
                         <li><a href="#certifications" data-i18n="nav.courses">Cursos</a></li>
