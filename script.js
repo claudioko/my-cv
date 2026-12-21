@@ -268,7 +268,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!ringFrame) ringFrame = requestAnimationFrame(animateRing);
         }, { passive: true });
 
-        const hoverTargets = 'a, button, .cert-card, .skill-category, .timeline-content';
+        const hoverTargets = 'a, button, .cert-card, .skill-category, .ai-card, .timeline-content';
         document.addEventListener('mouseover', (e) => {
             const hovering = !!e.target.closest(hoverTargets);
             cursorRing.classList.toggle('expanded', hovering);
@@ -387,7 +387,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ================================================
     // 10. TILT EFFECT ON CARDS
     // ================================================
-    const tiltCards = document.querySelectorAll('.skill-category, .cert-card, .education-card, .reference-card');
+    const tiltCards = document.querySelectorAll('.skill-category, .ai-card, .cert-card, .education-card, .reference-card');
 
     if (!prefersReducedMotion) tiltCards.forEach(card => {
         card.addEventListener('mousemove', (e) => {
@@ -472,6 +472,14 @@ function readExperience() {
         date:        pdfText(item.querySelector('.timeline-date')),
         bullets:     [...item.querySelectorAll('.timeline-details li')].map(pdfText),
         tags:        [...item.querySelectorAll('.timeline-tags .tag')].map(pdfText)
+    }));
+}
+
+function readAiCards() {
+    return [...document.querySelectorAll('#ai .ai-card')].map(card => ({
+        title:   pdfText(card.querySelector('h3')),
+        context: pdfText(card.querySelector('.ai-card-context')),
+        bullets: [...card.querySelectorAll('.timeline-details li')].map(pdfText)
     }));
 }
 
@@ -635,6 +643,21 @@ function buildCvDoc() {
         };
     });
 
+    // --- AI-assisted development ---
+    const aiContent = readAiCards().map(c => ({
+        stack: [
+            {
+                columns: [
+                    { text: c.title, bold: true, fontSize: 9.5, color: DARK, width: '*' },
+                    { text: c.context, fontSize: 8.5, color: MUTED, alignment: 'right', width: 'auto' }
+                ],
+                margin: [0, 0, 0, 3]
+            },
+            { ul: c.bullets, fontSize: 8.5, color: BODY }
+        ],
+        margin: [0, 0, 0, 7]
+    }));
+
     // --- Skills (first two groups left, the rest right — mirrors the page layout) ---
     const leftSkills = [];
     const rightSkills = [];
@@ -726,6 +749,7 @@ function buildCvDoc() {
             ...headerBlock,
             sectionTitle(sectionTitleText('experience')),
             ...expContent,
+            ...(aiContent.length ? [sectionTitle(sectionTitleText('ai')), ...aiContent] : []),
             sectionTitle(sectionTitleText('skills')),
             skillsBlock,
             hrLine(),
