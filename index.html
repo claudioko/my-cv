@@ -540,39 +540,62 @@
     <section class="section" id="ai">
         <div class="container">
             <h2 class="section-title reveal" data-i18n-html="ai.title">Desarrollo con <span class="accent">IA</span></h2>
-            <p class="ai-intro reveal" data-i18n="ai.intro">Claude Code es mi herramienta principal de desarrollo asistido por IA. Lo uso en proyectos reales, como la migración del Formulario 29 del SII, y he ayudado a que otros equipos lo incorporen a su trabajo.</p>
+            <p class="ai-intro reveal" data-i18n="ai.intro">Uso Claude Code a diario desde hace más de seis meses como asistente de desarrollo en un monorepo empresarial (Vue 3, Spring Boot y Node), el de la migración del Formulario 29 del SII.</p>
             <div class="ai-grid">
                 <div class="ai-card reveal">
                     <div class="ai-card-header">
                         <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="8" y1="13" x2="16" y2="13"></line><line x1="8" y1="17" x2="13" y2="17"></line></svg>
-                        <h3 data-i18n="ai.plan.title">De requerimientos a plan de implementación</h3>
+                            stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                        <h3 data-i18n="ai.flow.title">Flujo de trabajo con control humano</h3>
                     </div>
-                    <p class="ai-card-context" data-i18n="ai.plan.context">Proyecto Migración Formulario 29 · SII</p>
+                    <p class="ai-card-context" data-i18n="ai.flow.context">Proyecto Migración Formulario 29 · SII</p>
                     <ul class="timeline-details">
-                        <li data-i18n="ai.plan.d1">Uso Claude Code para leer y analizar los documentos de requerimientos del Formulario 29.</li>
-                        <li data-i18n="ai.plan.d2">A partir de ese análisis genero la planificación de implementación de cada nueva funcionalidad antes de escribir código.</li>
+                        <li data-i18n="ai.flow.d1">Cada cambio parte de una planificación previa que apruebo antes de que el agente toque el código.</li>
+                        <li data-i18n="ai.flow.d2">Reglas de alcance por módulo que limitan lo que el agente puede modificar en el monorepo.</li>
+                        <li data-i18n="ai.flow.d3">Mantengo el control manual de git y del testing: la IA propone, yo reviso y decido.</li>
                     </ul>
                     <div class="timeline-tags">
                         <span class="tag">Claude Code</span>
-                        <span class="tag" data-i18n="ai.tag.requirements">Análisis de requerimientos</span>
                         <span class="tag" data-i18n="ai.tag.planning">Planificación</span>
+                        <span class="tag" data-i18n="ai.tag.review">Revisión humana</span>
                     </div>
                 </div>
                 <div class="ai-card reveal">
                     <div class="ai-card-header">
                         <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                        <h3 data-i18n="ai.skills.title">Skills a medida del proyecto</h3>
+                        <h3 data-i18n="ai.context.title">Skills y memoria del proyecto</h3>
                     </div>
-                    <p class="ai-card-context" data-i18n="ai.skills.context">Proyecto Migración Formulario 29 · SII</p>
+                    <p class="ai-card-context" data-i18n="ai.context.context">Proyecto Migración Formulario 29 · SII</p>
                     <ul class="timeline-details">
-                        <li data-i18n="ai.skills.d1">Creé skills de Claude Code específicas para el proyecto Formulario 29.</li>
-                        <li data-i18n="ai.skills.d2">Dejan como instrucciones reutilizables las tareas propias del proyecto, para que el agente las ejecute siempre de la misma forma.</li>
+                        <li data-i18n="ai.context.d1">Creé skills de Claude Code específicas para el proyecto.</li>
+                        <li data-i18n="ai.context.d2">Memoria persistente de decisiones técnicas, con más de 40 notas que el agente consulta entre sesiones.</li>
+                        <li data-i18n="ai.context.d3">Leo con Claude Code los documentos de requerimientos y genero la planificación de cada nueva funcionalidad.</li>
                     </ul>
                     <div class="timeline-tags">
                         <span class="tag">Claude Code Skills</span>
-                        <span class="tag" data-i18n="ai.tag.automation">Automatización</span>
+                        <span class="tag" data-i18n="ai.tag.memory">Memoria persistente</span>
+                        <span class="tag" data-i18n="ai.tag.requirements">Análisis de requerimientos</span>
+                    </div>
+                </div>
+                <div class="ai-card reveal">
+                    <div class="ai-card-header">
+                        <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        <h3 data-i18n="ai.cases.title">Casos de aplicación</h3>
+                    </div>
+                    <p class="ai-card-context" data-i18n="ai.cases.context">Proyecto Migración Formulario 29 · SII</p>
+                    <ul class="timeline-details">
+                        <li data-i18n="ai.cases.d1">Migración de un motor de reglas de validación.</li>
+                        <li data-i18n="ai.cases.d2">Creación de arneses de test automatizados.</li>
+                        <li data-i18n="ai.cases.d3">Integración de una librería de componentes compartida.</li>
+                        <li data-i18n="ai.cases.d4">Reestructuración del frontend.</li>
+                    </ul>
+                    <div class="timeline-tags">
+                        <span class="tag">Vue 3</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Testing</span>
                     </div>
                 </div>
                 <div class="ai-card reveal">
